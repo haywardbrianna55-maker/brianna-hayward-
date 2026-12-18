@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Golden Fields | The Album</title>
+
+    <link rel="stylesheet" href="Style copy.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="main-header">
+    <a href="index.html" class="logo">THE GOLDEN FIELDS</a>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="features.html">THE ALBUM</a>
+        <a href="order.html">MERCH</a>
+    </nav>
+</header>
+
+
+<!-- ALBUM HERO -->
+
+<section class="album-hero">
+
+    <p class="section-label">THE OFFICIAL ALBUM</p>
+
+    <h1>THE GOLDEN FIELDS</h1>
+
+    <div class="gold-line"></div>
+
+    <p>Eight Songs. Endless Memories. Stories That Last Forever.</p>
+
+</section>
+
+
+<!-- FRONT AND BACK COVERS -->
+
+<section class="cover-section">
+
+    <div class="cover-heading">
+        <p class="section-label">THE ARTWORK</p>
+        <h2>More Than Just An Album.</h2>
+        <p>Every detail tells a story. Every image holds a memory.</p>
+    </div>
+
+    <div class="cover-gallery">
+
+        <div class="cover-card">
+            <img src="insert-2.jpg"
+                 alt="The Golden Fields front album cover">
+
+            <h3>INSERT 1</h3>
+            <p>The beginning of every story.</p>
+        </div>
+
+        <div class="cover-card">
+            <img src="insert -1.jpg"
+                 alt="The Golden Fields back album cover">
+
+            <h3>INSERT 2</h3>
+            <p>Eight songs. One unforgettable journey.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MUSIC PLAYER -->
+
+<section class="track-section" id="music">
+
+    <p class="section-label">LISTEN TO THE MUSIC</p>
+
+    <h2>The Soundtrack of Memories.</h2>
+
+    <p class="track-intro">
+        Turn up the volume and experience all eight original songs
+        from The Golden Fields.
+    </p>
+
+    <div class="player-container">
+
+        <div class="player-top">
+
+            <img src="front cover 1.jpg"
+                 alt="Album artwork"
+                 class="player-cover">
+
+            <div>
+                <p class="section-label">NOW PLAYING</p>
+                <h3 id="current-title">Select a Song</h3>
+                <p>THE GOLDEN FIELDS</p>
+            </div>
+
+        </div>
+
+        <audio id="audio-player"></audio>
+
+        <div class="player-controls">
+
+            <button onclick="previousSong()">|◀</button>
+
+            <button onclick="togglePlay()" id="play-button">
+                ▶
+            </button>
+
+            <button onclick="nextSong()">▶|</button>
+
+        </div>
+
+        <div class="progress-area">
+
+            <span id="current-time">0:00</span>
+
+            <input type="range" id="progress"
+                   value="0" min="0" max="100">
+
+            <span id="duration">0:00</span>
+
+        </div>
+
+        <p class="player-note">
+            SELECT A TRACK BELOW TO START LISTENING
+        </p>
+
+    </div>
+
+
+    <!-- TRACK LIST -->
+
+    <div class="track-list">
+
+        <div class="track" onclick="playSong(0)">
+            <span>01</span>
+            <div>
+                <h3>He Was the Kinda Man Everybody Knew</h3>
+                <p>A song about a man who left a lasting legacy.</p>
+            </div>
+            <button>▶</button>
+        </div>
+
+        <div class="track" onclick="playSong(1)">
+            <span>02</span>
+            <div>
+                <h3>Backroads and Memories</h3>
+                <p>Looking back on the roads that brought us together.</p>
+            </div>
+            <button>▶</button>
+        </div>
+
+        <div class="track" onclick="playSong(2)">
+            <span>03</span>
+            <div>
+                <h3>The Ones We Never Forget</h3>
+                <p>For the people who will always be in our hearts.</p>
+            </div>
+            <button>▶</button>
+        </div>
+
+        <div class="track" onclick="playSong(3)">
+            <span>04</span>
+            <div>
+                <h3>Where the Dogs Run</h3>
+                <p>A tribute to the loyal friends we miss.</p>
+            </div>
+            <button>▶</button>
+        </div>
+
+        <div class="track" onclick="playSong(4)">
+            <span>05</span>
+            <div>
+                <h3>Running Through the Fields</h3>
+                <p>Remembering the freedom of the open fields.</p>
+            </div>
+            <button>▶</button>
+        </div>
+
+        <div class="track" onclick="playSong(5)">
+            <span>06</span>
+            <div>
+                <h3>The Roads That Lead to You</h3>
+                <p>Some connections never disappear.</p>
+            </div>
+            <button>▶</button>
+        </div>
+
+        <div class="track" onclick="playSong(6)">
+            <span>07</span>
+            <div>
+                <h3>We'll Meet at the End of the Road</h3>
+                <p>A reminder that love and memories live on.</p>
+            </div>
+            <button>▶</button>
+        </div>
+
+        <div class="track" onclick="playSong(7)">
+            <span>08</span>
+            <div>
+                <h3>Till the Sun Goes Down</h3>
+                <p>One last song beneath the golden sunset.</p>
+            </div>
+            <button>▶</button>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ALBUM STORY -->
+
+<section class="album-story">
+
+    <div class="album-story-content">
+
+        <p class="section-label">BEHIND THE ALBUM</p>
+
+        <h2>Every Song Has<br>A Meaning.</h2>
+
+        <div class="gold-line"></div>
+
+        <p>
+           I designed The Golden Fields to represent two very
+            important men who meant so much more than just the 
+            world to my family. They touched the lives of many
+            people, and their memories continue to live on through
+            everyone who knew and loved them. I wanted this album
+            to be a way of remembering them and showing how much
+             of an impact they had on the people around them.
+        </p>
+
+        <p>
+            The golden fields represent a place where memories
+            live forever and where every story has a place.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- DEDICATION -->
+
+<section class="dedication">
+
+    <p class="section-label">WITH LOVE, ALWAYS</p>
+
+    <h2>For The Ones<br>We Carry With Us.</h2>
+
+    <p>
+        Some people leave footprints on our hearts.
+        Some memories never fade.
+        And some stories deserve to be told forever.
+    </p>
+
+</section>
+
+
+<!-- MERCHANDISE LINK -->
+
+<section class="album-merch">
+
+    <p class="section-label">TAKE THE MEMORIES WITH YOU</p>
+
+    <h2>Wear The Music.</h2>
+
+    <p>Explore The Golden Fields merchandise collection.</p>
+
+    <a href="merch.html" class="hero-button">
+        EXPLORE MERCHANDISE
+    </a>
+
+</section>
+
+
+<footer>
+
+    <h2>THE GOLDEN FIELDS</h2>
+
+    <p>WHERE MEMORIES MEET THE MUSIC</p>
+
+    <p>© 2026 The Golden Fields | All Rights Reserved</p>
+
+</footer>
+
+
+<script>
+
+// ADD YOUR 8 SONG FILES TO THE SONGS FOLDER
+
+const songs = [
+    {
+        title: "He Was the Kinda Man Everybody Knew",
+        file: "songs/song1.mp3"
+    },
+    {
+        title: "Backroads and Memories",
+        file: "songs/song2.mp3"
+    },
+    {
+        title: "The Ones We Never Forget",
+        file: "songs/song3.mp3"
+    },
+    {
+        title: "Where the Dogs Run",
+        file: "songs/song4.mp3"
+    },
+    {
+        title: "Running Through the Fields",
+        file: "songs/song5.mp3"
+    },
+    {
+        title: "The Roads That Lead to You",
+        file: "songs/song6.mp3"
+    },
+    {
+        title: "We'll Meet at the End of the Road",
+        file: "songs/song7.mp3"
+    },
+    {
+        title: "Till the Sun Goes Down",
+        file: "songs/song8.mp3"
+    }
+];
+
+const audio = document.getElementById("audio-player");
+const title = document.getElementById("current-title");
+const playButton = document.getElementById("play-button");
+const progress = document.getElementById("progress");
+
+let currentSong = 0;
+
+function playSong(index) {
+
+    currentSong = index;
+
+    audio.src = songs[index].file;
+    title.textContent = songs[index].title;
+
+    audio.play();
+
+    playButton.textContent = "Ⅱ";
+}
+
+function togglePlay() {
+
+    if (!audio.src) {
+        playSong(0);
+        return;
+    }
+
+    if (audio.paused) {
+        audio.play();
+        playButton.textContent = "Ⅱ";
+    } else {
+        audio.pause();
+        playButton.textContent = "▶";
+    }
+
+}
+
+function nextSong() {
+    currentSong = (currentSong + 1) % songs.length;
+    playSong(currentSong);
+}
+
+function previousSong() {
+    currentSong = (currentSong - 1 + songs.length) % songs.length;
+    playSong(currentSong);
+}
+
+audio.addEventListener("ended", nextSong);
+
+audio.addEventListener("timeupdate", () => {
+
+    if (audio.duration) {
+        progress.value =
+            (audio.currentTime / audio.duration) * 100;
+
+        document.getElementById("current-time").textContent =
+            formatTime(audio.currentTime);
+    }
+
+});
+
+audio.addEventListener("loadedmetadata", () => {
+    document.getElementById("duration").textContent =
+        formatTime(audio.duration);
+});
+
+progress.addEventListener("input", () => {
+
+    if (audio.duration) {
+        audio.currentTime =
+            (progress.value / 100) * audio.duration;
+    }
+
+});
+
+audio.addEventListener("pause", () => {
+    playButton.textContent = "▶";
+});
+
+audio.addEventListener("play", () => {
+    playButton.textContent = "Ⅱ";
+});
+
+function formatTime(seconds) {
+
+    if (!Number.isFinite(seconds)) return "0:00";
+
+    const minutes = Math.floor(seconds / 60);
+    const remaining = Math.floor(seconds % 60);
+
+    return minutes + ":" + String(remaining).padStart(2, "0");
+}
+
+</script>
+
+</body>
+</html>

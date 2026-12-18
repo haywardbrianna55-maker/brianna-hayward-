@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Golden Fields | Merchandise</title>
+
+    <link rel="stylesheet" href="Style copy.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="main-header">
+    <a href="index.html" class="logo">THE GOLDEN FIELDS</a>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="features.html">THE ALBUM</a>
+        <a href="order.html">MERCH</a>
+    </nav>
+</header>
+
+
+<!-- MERCH HERO -->
+
+<section class="merch-hero">
+
+    <p class="section-label">THE OFFICIAL COLLECTION</p>
+
+    <h1>WEAR THE MEMORIES.</h1>
+
+    <div class="gold-line"></div>
+
+    <p>Take a little piece of The Golden Fields wherever you go.</p>
+
+</section>
+
+
+<!-- MERCHANDISE -->
+
+<section class="merch-section">
+
+    <div class="merch-heading">
+        <p class="section-label">THE GOLDEN FIELDS STORE</p>
+        <h2>Our Merchandise.</h2>
+        <p>Country inspired. Memory made. Designed for you.</p>
+        <p>Click FRONT or BACK to view both sides of our clothing.</p>
+    </div>
+
+
+    <div class="merch-grid">
+
+
+        <!-- PRODUCT 1: T-SHIRT -->
+
+        <div class="merch-card">
+
+            <div class="product-viewer">
+
+                <img id="tshirt-image"
+                     src="t shirt 6.jpg"
+                     alt="The Golden Fields T-shirt front">
+
+                <div class="view-buttons">
+
+                    <button type="button"
+                            onclick="changeView('tshirt','front')"
+                            class="view-button active">
+                        FRONT
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="merch-info">
+
+                <p class="product-number">01 / APPAREL</p>
+
+                <h3>Classic Logo T-Shirt</h3>
+
+                <p>A comfortable T-shirt featuring The Golden Fields design.</p>
+
+                <span class="price">$30.00 CAD</span>
+
+                <button type="button"
+                        onclick="selectProduct('Classic Logo T-Shirt',30)">
+                    ORDER NOW
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 2: HOODIE -->
+
+        <div class="merch-card">
+
+            <div class="product-viewer">
+
+                <img id="hoodie-image"
+                     src="hoodie 1.jpg"
+                     alt="The Golden Fields hoodie front">
+
+                <div class="view-buttons">
+
+                    <button type="button"
+                            onclick="changeView('hoodie','front')"
+                            class="view-button active">
+                        FRONT
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="merch-info">
+
+                <p class="product-number">02 / APPAREL</p>
+
+                <h3>Country Logo Hoodie</h3>
+
+                <p>A cozy hoodie with our original country album artwork.</p>
+
+                <span class="price">$65.00 CAD</span>
+
+                <button type="button"
+                        onclick="selectProduct('Country Logo Hoodie',65)">
+                    ORDER NOW
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 3: TANK TOP -->
+
+        <div class="merch-card">
+
+            <div class="product-viewer">
+
+                <img id="tank-image"
+                     src="tanktop 3.jpg"
+                     alt="The Golden Fields tank top front">
+
+                <div class="view-buttons">
+
+                    <button type="button"
+                            onclick="changeView('tank','front')"
+                            class="view-button active">
+                        FRONT
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="merch-info">
+
+                <p class="product-number">03 / APPAREL</p>
+
+                <h3>Golden Fields Tank Top</h3>
+
+                <p>A lightweight tank top for warm summer days.</p>
+
+                <span class="price">$28.00 CAD</span>
+
+                <button type="button"
+                        onclick="selectProduct('Golden Fields Tank Top',28)">
+                    ORDER NOW
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 4: QUARTER ZIP -->
+
+        <div class="merch-card">
+
+            <div class="product-viewer">
+
+                <img id="quarterzip-image"
+                     src="quarter 5.jpg"
+                     alt="The Golden Fields quarter zip front">
+
+                <div class="view-buttons">
+
+                    <button type="button"
+                            onclick="changeView('quarterzip','front')"
+                            class="view-button active">
+                        FRONT
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="merch-info">
+
+                <p class="product-number">04 / APPAREL</p>
+
+                <h3>Golden Fields Quarter Zip</h3>
+
+                <p>A comfortable quarter zip featuring The Golden Fields design.</p>
+
+                <span class="price">$55.00 CAD</span>
+
+                <button type="button"
+                        onclick="selectProduct('Golden Fields Quarter Zip',55)">
+                    ORDER NOW
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 5: HAT -->
+
+        <div class="merch-card">
+
+            <img src="hat 2.jpg" alt="The Golden Fields Hat">
+
+            <div class="merch-info">
+
+                <p class="product-number">05 / ACCESSORIES</p>
+
+                <h3>Classic Country Hat</h3>
+
+                <p>A stylish everyday hat featuring our band name.</p>
+
+                <span class="price">$32.00 CAD</span>
+
+                <button type="button"
+                        onclick="selectProduct('Classic Country Hat',32)">
+                    ORDER NOW
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 6: TOTE BAG -->
+
+        <div class="merch-card">
+
+            <img src="tote b ag 7.jpg" alt="The Golden Fields Tote Bag">
+
+            <div class="merch-info">
+
+                <p class="product-number">06 / ACCESSORIES</p>
+
+                <h3>Golden Fields Tote Bag</h3>
+
+                <p>A reusable bag with our signature country design.</p>
+
+                <span class="price">$25.00 CAD</span>
+
+                <button type="button"
+                        onclick="selectProduct('Golden Fields Tote Bag',25)">
+                    ORDER NOW
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 7: ALBUM -->
+
+        <div class="merch-card">
+
+            <img src="My Mock up - fianl album-BriannaHayward.pdf" alt="The Golden Fields Album">
+
+            <div class="merch-info">
+
+                <p class="product-number">07 / COLLECTORS</p>
+
+                <h3>Official Album mock up</h3>
+
+                <p>Take home the original Golden Fields album artwork.</p>
+
+                <span class="price">$20.00 CAD</span>
+
+                <button type="button"
+                        onclick="selectProduct('Official Album Bundle',20)">
+                    ORDER NOW
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ORDER FORM -->
+
+<section class="order-section" id="order">
+
+    <div class="order-heading">
+
+        <p class="section-label">MAKE IT YOURS</p>
+
+        <h2>Place Your Order.</h2>
+
+        <p>Fill out the form below to order your favourite merchandise.</p>
+
+    </div>
+
+
+    <form id="order-form">
+
+        <h3 class="form-subheading">01 — YOUR INFORMATION</h3>
+
+        <div class="form-grid">
+
+            <div>
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" required placeholder="Enter your full name">
+            </div>
+
+            <div>
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" required placeholder="Enter your email">
+            </div>
+
+            <div>
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number">
+            </div>
+
+            <div>
+                <label for="address">Shipping Address *</label>
+                <input type="text" id="address" required placeholder="Street address">
+            </div>
+
+        </div>
+
+
+        <div class="form-divider"></div>
+
+
+        <h3 class="form-subheading">02 — YOUR MERCHANDISE</h3>
+
+        <div class="form-grid">
+
+            <div>
+                <label for="product">Choose Your Product *</label>
+
+                <select id="product" required>
+                    <option value="">Select merchandise</option>
+                    <option value="30">Classic Logo T-Shirt — $30</option>
+                    <option value="65">Country Logo Hoodie — $65</option>
+                    <option value="28">Golden Fields Tank Top — $28</option>
+                    <option value="55">Golden Fields Quarter Zip — $55</option>
+                    <option value="32">Classic Country Hat — $32</option>
+                    <option value="25">Golden Fields Tote Bag — $25</option>
+                    <option value="20">Official Album Bundle — $20</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="quantity">Quantity *</label>
+
+                <input type="number" id="quantity"
+                       min="1" max="20" value="1" required>
+            </div>
+
+            <div>
+                <label for="size">Clothing Size</label>
+
+                <select id="size">
+                    <option value="Not applicable">Not applicable</option>
+                    <option>XS</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                    <option>XXL</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="colour">Preferred Colour</label>
+
+                <select id="colour">
+                    <option>Black</option>
+                    <option>Brown</option>
+                    <option>White</option>
+                    <option>Cream</option>
+                </select>
+            </div>
+
+        </div>
+
+
+        <div class="form-divider"></div>
+
+
+        <h3 class="form-subheading">03 — ADDITIONAL DETAILS</h3>
+
+        <label for="notes">Special Requests</label>
+
+        <textarea id="notes" rows="4"
+            placeholder="Any additional requests?"></textarea>
+
+
+        <div class="order-total">
+
+            <p>YOUR ORDER TOTAL</p>
+
+            <h2 id="total">$0.00 CAD</h2>
+
+            <small>Shipping and applicable taxes are not included.</small>
+
+        </div>
+
+
+        <button type="submit" class="submit-order">
+            SUBMIT YOUR ORDER
+        </button>
+
+        <p class="form-note">
+            This is a demonstration order form for the website project.
+            No payment will be processed.
+        </p>
+
+    </form>
+
+</section>
+
+
+<!-- ENDING -->
+
+<section class="merch-ending">
+
+    <p>THE GOLDEN FIELDS</p>
+
+    <h2>Made Of Memories.</h2>
+
+    <a href="features.html" class="hero-button">
+        DISCOVER THE ALBUM
+    </a>
+
+</section>
+
+
+<footer>
+
+    <h2>THE GOLDEN FIELDS</h2>
+
+    <p>WHERE MEMORIES MEET THE MUSIC</p>
+
+    <p>© 2026 The Golden Fields | All Rights Reserved</p>
+
+    <a href="index.html">HOME</a>
+    <a href="features.html">THE ALBUM</a>
+    <a href="order.html">MERCH</a>
+
+</footer>
+
+
+<script>
+
+// FRONT AND BACK IMAGE SWITCHING
+
+const productImages = {
+
+    tshirt: {
+        front: "images/tshirt.jpg",
+        back: "images/tshirt-back.jpg"
+    },
+
+    hoodie: {
+        front: "hoodie-front 1.jpg",
+        back: "hoodie-back.jpg"
+    },
+
+    tank: {
+        front: "images/tanktop.jpg",
+        back: "images/tanktop-back.jpg"
+    },
+
+    quarterzip: {
+        front: "images/quarterzip-front.jpg",
+        back: "images/quarterzip-back.jpg"
+    }
+
+};
+
+
+function changeView(product, side) {
+
+    const image = document.getElementById(product + "-image");
+
+    image.src = productImages[product][side];
+
+    image.alt = "The Golden Fields " + product + " " + side;
+
+    const buttons = image.parentElement.querySelectorAll(".view-button");
+
+    buttons.forEach(button => {
+
+        button.classList.remove("active");
+
+        if (button.textContent.trim().toLowerCase() === side) {
+            button.classList.add("active");
+        }
+
+    });
+
+}
+
+
+// ORDER FORM
+
+const productSelect = document.getElementById("product");
+const quantityInput = document.getElementById("quantity");
+const total = document.getElementById("total");
+
+
+function updateTotal() {
+
+    const price = Number(productSelect.value) || 0;
+    const amount = Number(quantityInput.value) || 0;
+
+    total.textContent =
+        "$" + (price * amount).toFixed(2) + " CAD";
+
+}
+
+
+productSelect.addEventListener("change", updateTotal);
+
+quantityInput.addEventListener("input", updateTotal);
+
+
+function selectProduct(name, price) {
+
+    productSelect.value = String(price);
+
+    updateTotal();
+
+    document.getElementById("order").scrollIntoView({
+        behavior: "smooth"
+    });
+
+}
+
+
+document.getElementById("order-form").addEventListener("submit",
+function(event) {
+
+    event.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const address = document.getElementById("address").value;
+    const selected = productSelect.options[productSelect.selectedIndex].text;
+    const amount = quantityInput.value;
+
+    if (!productSelect.value) {
+        alert("Please select a merchandise item.");
+        return;
+    }
+
+    alert(
+        "Thank you, " + name + "!\n\n" +
+        "Your demonstration order has been completed.\n\n" +
+        "Product: " + selected + "\n" +
+        "Quantity: " + amount + "\n" +
+        "Total: " + total.textContent + "\n\n" +
+        "Email: " + email + "\n" +
+        "Address: " + address
+    );
+
+    document.getElementById("order-form").reset();
+
+    updateTotal();
+
+});
+
+</script>
+
+</body>
+</html>
